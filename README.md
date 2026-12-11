@@ -36,7 +36,7 @@ Developed visualizations to communicate business insights.
 Key objective: Identify sales patterns and provide insights that support better business decisions.
 </p>
 
-[View_Project_Repository](https://github.com/Danielkilango/Coffee-Shop-Sales-Analysis/)
+[View_Project_Repository](https://github.com/Danielkilango/Coffee-Shop-Sales-Analysis-)
 
 
 
